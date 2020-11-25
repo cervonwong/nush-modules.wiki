@@ -4,22 +4,24 @@ The structure takes inspiration from [Matt Rešetár's Clean Architecture course
 
 ## Overview
 
+```
 lib/
-- core
-  - constants
-  - data
-  - domain
-  - presentation
-  - theme
-- features
-  - timetable
-    - data
-    - domain
-    - presentation
-  - <etc.>
-- screens
-  - AboutScreen.dart
-  - <etc.>
+├───core
+│   ├───constants
+│   ├───data
+│   ├───domain
+│   ├───presentation
+│   └───theme
+├───features
+│   ├───timetable
+│   │   ├───data
+│   │   ├───domain
+│   │   └───presentation
+│   └───<etc.>
+└───screens
+    ├───AboutScreen.dart
+    └───<etc.>
+```
 
 ## `core` directory
 
@@ -35,17 +37,19 @@ If one feature directory _really needs_ to depend on another feature directory. 
 
 There are actually more sub-directories within these directories:
 
-- data
-  - data_sources
-  - models
-  - repositories
-- domain
-  - entities
-  - repositories
-  - use_cases
-- presentation
-  - bloc
-  - widgets
+```
+├───data
+│   ├───data_sources
+│   ├───models
+│   └───repositories
+├───domain
+│   ├───entities
+│   ├───repositories
+│   └───use_cases
+└───presentation
+    ├───bloc
+    └───widgets
+```
 
 Please see [Matt Rešetár's Clean Architecture course](https://resocoder.com/2019/08/27/flutter-tdd-clean-architecture-course-1-explanation-project-structure/) on more explanation on each of these sub-directories.
 
